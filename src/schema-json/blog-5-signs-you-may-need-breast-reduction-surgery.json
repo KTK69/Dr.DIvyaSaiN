@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery",
+      "name": "5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains | Dr. Divya Sai Narsingam",
+      "description": "Read about 5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/dbc5f2ad957ae12d45b6.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#article",
+      "headline": "5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains",
+      "description": "Read about 5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/dbc5f2ad957ae12d45b6.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 503,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains",
+          "item": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery"
+        }
+      ]
+    }
+  ]
+}

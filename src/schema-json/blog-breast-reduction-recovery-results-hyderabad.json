@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad",
+      "name": "Breast Reduction Recovery & Long-Term Results | Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "How long is breast reduction recovery? Dr. Divya Sai Narsingam covers pain, return to work, exercise, breastfeeding and long-term results. Book in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/6de0654941914b00f779.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-09-24",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#article",
+      "headline": "Breast Reduction Recovery & Long-Term Results | Hyderabad",
+      "description": "How long is breast reduction recovery? Dr. Divya Sai Narsingam covers pain, return to work, exercise, breastfeeding and long-term results. Book in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/6de0654941914b00f779.jpeg"
+      ],
+      "datePublished": "2026-09-24",
+      "dateModified": "2026-09-24",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1600,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reduction Recovery & Long-Term Results | Hyderabad",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad"
+        }
+      ]
+    }
+  ]
+}

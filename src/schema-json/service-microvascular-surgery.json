@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery",
+      "name": "Microvascular Surgery in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Free flap tissue transfer using operating microscope for complex reconstruction. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/cc5c17be99e839f173c0.jpeg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Complex tissue defect"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Limb trauma"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Cancer resection defect"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#procedure",
+      "name": "Microvascular Surgery",
+      "alternateName": [
+        "Free Flap Reconstruction",
+        "Microsurgery"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery",
+      "description": "Microvascular surgery involves the transfer of tissue — skin, muscle, or bone — from one part of the body to another, using tiny blood vessel anastomoses performed under a surgical microscope. This technique allows reconstruction of complex defects where simpler methods are inadequate.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Head and neck, limbs, breast",
+      "howPerformed": "Free flap transfer for head, neck, and limb defects; Perforator flap design and harvest; Anastomosis under surgical microscopy; Postoperative flap monitoring and salvage.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/cc5c17be99e839f173c0.jpeg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is microvascular free flap surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tissue such as skin, fat, muscle or bone is moved from one part of the body to another, and its tiny blood vessels are joined to vessels at the new site under an operating microscope so the tissue stays alive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is microvascular reconstruction needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is used for large or complex defects after cancer surgery, severe limb trauma or infection, where simpler options such as skin grafts or local flaps cannot provide durable coverage or function."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a free flap operation take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free flap surgery usually takes several hours, depending on complexity. The flap is closely monitored for the first few days after surgery to check its blood supply."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the success rate of free flap surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In experienced hands, free flap success rates are high, commonly reported above 90 to 95 percent. Your surgeon will explain your individual risk based on your health and the type of reconstruction."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Microvascular Surgery",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery"
+        }
+      ]
+    }
+  ]
+}

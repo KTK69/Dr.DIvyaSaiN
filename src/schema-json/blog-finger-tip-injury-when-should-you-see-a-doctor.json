@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor",
+      "name": "Finger Tip Injury: When Should You See a Doctor? | Dr. Divya Sai Narsingam",
+      "description": "Learn when a fingertip injury requires medical attention. Understand common causes, warning signs, first aid, treatment options, recovery, and prevention tips from Dr. Divya Sai Narsingam in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/1c3c9827a58b64ce551a.jpg"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Fingertip injury"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-09-01",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#article",
+      "headline": "Finger Tip Injury: When Should You See a Doctor?",
+      "description": "Learn when a fingertip injury requires medical attention. Understand common causes, warning signs, first aid, treatment options, recovery, and prevention tips from Dr. Divya Sai Narsingam in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/1c3c9827a58b64ce551a.jpg"
+      ],
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-09-01",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 667,
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Fingertip injury"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Finger Tip Injury: When Should You See a Doctor?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor"
+        }
+      ]
+    }
+  ]
+}

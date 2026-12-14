@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction",
+      "name": "Onco Reconstruction in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Surgical restoration following cancer resection, preserving function and form. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/78d25915f99af681cb79.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Breast cancer"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Head and neck cancer"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Skin cancer"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#procedure",
+      "name": "Onco Reconstruction",
+      "alternateName": [
+        "Oncoplastic Reconstruction",
+        "Cancer Reconstruction Surgery"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction",
+      "description": "Oncoplastic and reconstructive surgery following tumor resection in breast, head and neck, skin, and soft tissue cancers. Dr. Narsingam works closely with oncology teams to plan resection margins and simultaneous or staged reconstruction, restoring both function and appearance.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Breast, head and neck, skin and soft tissue",
+      "howPerformed": "Immediate and delayed breast reconstruction post-mastectomy; Skin and soft tissue coverage after wide local excision; Head and neck reconstruction following tumour removal; Coordination with oncosurgery teams for optimal outcomes.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/78d25915f99af681cb79.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is onco reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Onco reconstruction is plastic surgery that rebuilds tissue removed during cancer surgery. It restores the shape and function of areas such as the breast, face, head and neck, or limbs, using implants, local flaps, skin grafts or microvascular free flaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can reconstruction be done at the same time as cancer surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. Immediate reconstruction is planned with the oncology team and done in the same operation. When radiotherapy or other treatment is needed first, delayed reconstruction can be done months or years later with good results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does reconstruction affect cancer treatment or follow-up?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reconstruction is planned so it does not delay chemotherapy or radiotherapy, and modern techniques do not prevent cancer surveillance. Your surgical, medical and radiation oncologists agree on the timing before surgery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I consult Dr. Divya Sai Narsingam for onco reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultations are available at AIG Hospitals, Banjara Hills and CARE Hospitals, Gachibowli in Hyderabad. Call or WhatsApp +91 99001 35489 to book."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Onco Reconstruction",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction"
+        }
+      ]
+    }
+  ]
+}

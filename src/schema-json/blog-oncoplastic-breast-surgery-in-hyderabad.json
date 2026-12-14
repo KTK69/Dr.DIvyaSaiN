@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad",
+      "name": "Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape | Dr. Divya Sai Narsingam",
+      "description": "Read about Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/373d4239cc0fe9812515.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Oncoplastic breast surgery"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#article",
+      "headline": "Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape",
+      "description": "Read about Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/373d4239cc0fe9812515.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 449,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Oncoplastic breast surgery"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape",
+          "item": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad"
+        }
+      ]
+    }
+  ]
+}

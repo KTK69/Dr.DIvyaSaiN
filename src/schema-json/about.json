@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://drdivyaplasticsurgeon.com/aboutus#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/aboutus",
+      "name": "About | Plastic Surgeon Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Learn about Dr. Divya Sai Narsingam – qualifications, experience, and patient-centered reconstructive and cosmetic surgery practice in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "dateModified": "2026-12-10",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/aboutus#breadcrumb"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://drdivyaplasticsurgeon.com/aboutus#pub-propeller-flaps",
+      "headline": "Propeller flaps in reconstruction of leg and foot defects",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Mohan Kumaraswamy"
+        },
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#physician"
+        },
+        {
+          "@type": "Person",
+          "name": "Roshan N Shetty"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Chirurgia Plastyczna i Oparzenia"
+      },
+      "datePublished": "2018"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://drdivyaplasticsurgeon.com/aboutus#pub-h-pylori",
+      "headline": "Prevalence and impact of Helicobacter pylori in dyspepsia",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Srinivas Y"
+        },
+        {
+          "@type": "Person",
+          "name": "Prasad PK"
+        },
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#physician"
+        }
+      ],
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "International Surgery Journal"
+      },
+      "datePublished": "2016"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/aboutus#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Dr. Divya Sai Narsingam",
+          "item": "https://drdivyaplasticsurgeon.com/aboutus"
+        }
+      ]
+    }
+  ]
+}

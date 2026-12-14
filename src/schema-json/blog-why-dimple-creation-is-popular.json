@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular",
+      "name": "Why Dimple Creation Is One of the Most Loved Cosmetic Procedures | Dr. Divya Sai Narsingam",
+      "description": "Read about Why Dimple Creation Is One of the Most Loved Cosmetic Procedures by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/b3a7642e6a5c7364cb0f.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Dimple creation (dimpleplasty)"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-04",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#article",
+      "headline": "Why Dimple Creation Is One of the Most Loved Cosmetic Procedures",
+      "description": "Read about Why Dimple Creation Is One of the Most Loved Cosmetic Procedures by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/b3a7642e6a5c7364cb0f.png"
+      ],
+      "datePublished": "2026-06-04",
+      "dateModified": "2026-06-04",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 828,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Dimple creation (dimpleplasty)"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why Dimple Creation Is One of the Most Loved Cosmetic Procedures",
+          "item": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular"
+        }
+      ]
+    }
+  ]
+}

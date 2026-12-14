@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/privacy-policy#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/privacy-policy",
+      "name": "Privacy Policy - Dr. Divya Sai Narsingam, Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Read the privacy policy for Dr. Divya Sai Narsingam's practice and patient communication.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "dateModified": "2026-05-21",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/privacy-policy#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/privacy-policy#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Privacy Policy",
+          "item": "https://drdivyaplasticsurgeon.com/privacy-policy"
+        }
+      ]
+    }
+  ]
+}

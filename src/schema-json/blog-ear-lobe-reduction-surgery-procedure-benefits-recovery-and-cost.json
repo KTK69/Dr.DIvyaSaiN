@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost",
+      "name": "Ear Lobe Reduction Surgery: Procedure, Benefits, Recovery & Cost | Dr. Divya Sai Narsingam",
+      "description": "Learn about ear lobe reduction surgery, including the procedure, benefits, recovery time, risks, and cost in Hyderabad. Expert care by Dr. Divya Sai Narsingam.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/0f9535dd6f8c5a32dd9d.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Ear lobe reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-09-01",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#article",
+      "headline": "Ear Lobe Reduction Surgery: Procedure, Benefits, Recovery & Cost",
+      "description": "Learn about ear lobe reduction surgery, including the procedure, benefits, recovery time, risks, and cost in Hyderabad. Expert care by Dr. Divya Sai Narsingam.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/0f9535dd6f8c5a32dd9d.jpeg"
+      ],
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-09-01",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 561,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Ear lobe reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ear Lobe Reduction Surgery: Procedure, Benefits, Recovery & Cost",
+          "item": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost"
+        }
+      ]
+    }
+  ]
+}

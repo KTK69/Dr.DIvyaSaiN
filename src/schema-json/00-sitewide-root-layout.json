@@ -1,0 +1,380 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://drdivyaplasticsurgeon.com/#website",
+      "url": "https://drdivyaplasticsurgeon.com",
+      "name": "Dr. Divya Sai Narsingam – Plastic & Reconstructive Surgeon, Hyderabad",
+      "alternateName": [
+        "Dr Divya Plastic Surgeon",
+        "drdivyaplasticsurgeon.com"
+      ],
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": [
+        "Person",
+        "IndividualPhysician"
+      ],
+      "@id": "https://drdivyaplasticsurgeon.com/#physician",
+      "name": "Dr. Divya Sai Narsingam",
+      "alternateName": [
+        "Divya Sai Narsingam",
+        "Dr. Divya Narsingam",
+        "Divya S. Narsingam",
+        "Dr. Divya Sai Narsingham",
+        "Dr. Divya Sai Narasingam"
+      ],
+      "givenName": "Divya Sai",
+      "familyName": "Narsingam",
+      "honorificPrefix": "Dr.",
+      "honorificSuffix": "MBBS, MS (General Surgery), MCh (Plastic Surgery)",
+      "gender": "https://schema.org/Female",
+      "jobTitle": "Consultant Plastic & Reconstructive Surgeon",
+      "description": "Dr. Divya Sai Narsingam is a consultant plastic and reconstructive surgeon in Hyderabad with 15+ years of clinical experience (MBBS, MS General Surgery, MCh Plastic Surgery – University Topper 2017). She consults at AIG Hospitals, Banjara Hills and CARE Hospitals, Gachibowli, and specialises in breast reconstruction, onco-reconstruction, microvascular and hand surgery, trauma and burn reconstruction, and cosmetic breast, body and facial surgery.",
+      "url": "https://drdivyaplasticsurgeon.com/aboutus",
+      "mainEntityOfPage": "https://drdivyaplasticsurgeon.com/aboutus",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/images/img/DR%20Divya.jpeg",
+        "caption": "Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon, Hyderabad"
+      },
+      "logo": "https://drdivyaplasticsurgeon.com/images/img/Dr%20Divya%20Logo%20Circle.png",
+      "telephone": "+91-99001-35489",
+      "email": "drdivyaplasticsurgeon@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room No. 20, 1st Floor, AIG Hospitals, Banjara Hills",
+        "addressLocality": "Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500034",
+        "addressCountry": "IN"
+      },
+      "medicalSpecialty": "https://schema.org/PlasticSurgery",
+      "knowsAbout": [
+        "Plastic surgery",
+        "Reconstructive surgery",
+        "Breast reconstruction",
+        "Oncoplastic breast surgery",
+        "Microvascular surgery",
+        "Free flap reconstruction",
+        "Hand surgery",
+        "Replantation",
+        "Burn reconstruction",
+        "Skin grafting",
+        "Maxillofacial trauma",
+        "Breast augmentation",
+        "Breast reduction",
+        "Mastopexy",
+        "Rhinoplasty",
+        "Abdominoplasty",
+        "Liposuction",
+        "Gynecomastia surgery",
+        "Scar revision"
+      ],
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Plastic and Reconstructive Surgeon",
+        "occupationLocation": {
+          "@type": "City",
+          "name": "Hyderabad"
+        }
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "MCh (Plastic Surgery)",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "MS Ramaiah Medical College, Bengaluru"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "MS (General Surgery)",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Mediciti Institute of Medical Sciences, Hyderabad"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "MBBS",
+          "credentialCategory": "degree",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Gandhi Medical College, Secunderabad"
+          }
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "MS Ramaiah Medical College, Bengaluru"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Mediciti Institute of Medical Sciences, Hyderabad"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Gandhi Medical College, Secunderabad"
+        },
+        {
+          "@type": "Hospital",
+          "name": "MNJ Institute of Oncology & Regional Cancer Centre, Hyderabad"
+        }
+      ],
+      "award": [
+        "University Topper, MCh Plastic Surgery – MS Ramaiah Medical College (2017)",
+        "Best Outgoing Student (Superspecialty) – MS Ramaiah Medical College (2017)",
+        "Best Poster Award – Association of Surgeons of India (2011)"
+      ],
+      "worksFor": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#aig-hospitals-banjara-hills"
+        },
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#care-hospitals-hitec-city"
+        }
+      ],
+      "hospitalAffiliation": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#aig-hospitals-banjara-hills"
+        },
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#care-hospitals-hitec-city"
+        }
+      ],
+      "practicesAt": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#location-aig"
+        },
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/#location-care"
+        }
+      ],
+      "isAcceptingNewPatients": true,
+      "availableService": [
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction#procedure",
+          "name": "Onco Reconstruction",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#procedure",
+          "name": "Breast Reconstruction",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#procedure",
+          "name": "Trauma Reconstruction",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#procedure",
+          "name": "Hand Surgery",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery#procedure",
+          "name": "Microvascular Surgery",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#procedure",
+          "name": "Maxillofacial Trauma",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#procedure",
+          "name": "Facial Plastic Surgery",
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#procedure",
+          "name": "Breast Augmentation",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-reduction#procedure",
+          "name": "Breast Reduction",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-reduction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#procedure",
+          "name": "Breast Lift (Mastopexy)",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#procedure",
+          "name": "Rhinoplasty",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#procedure",
+          "name": "Tummy Tuck (Abdominoplasty)",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#procedure",
+          "name": "Body Lipocontouring",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#procedure",
+          "name": "Gynecomastia Reduction",
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Hyderabad"
+        },
+        {
+          "@type": "State",
+          "name": "Telangana"
+        }
+      ],
+      "knowsLanguage": [
+        "en",
+        "te",
+        "hi"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/drreconstruct",
+        "https://www.youtube.com/@DrDivyaplasticsurgeon",
+        "https://www.carehospitals.com/doctor/hyderabad/hitec-city/divya-sai-narsingam-cosmetic-surgeon",
+        "https://www.practo.com/hyderabad/doctor/divya-sai-narsingam-plastic-surgeon"
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drdivyaplasticsurgeon.com/#location-aig",
+      "name": "Dr. Divya Sai Narsingam – Plastic Surgery Consultation, AIG Hospitals Banjara Hills",
+      "url": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills",
+      "image": "https://drdivyaplasticsurgeon.com/images/img/DR%20Divya.jpeg",
+      "telephone": "+91-99001-35489",
+      "email": "drdivyaplasticsurgeon@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room No. 20, 1st Floor, AIG Hospitals, Banjara Hills",
+        "addressLocality": "Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500034",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.4156,
+        "longitude": 78.4484
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=AIG+Hospitals+Banjara+Hills+Hyderabad",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "16:00",
+          "closes": "17:00"
+        }
+      ],
+      "medicalSpecialty": "https://schema.org/PlasticSurgery",
+      "isAcceptingNewPatients": true,
+      "containedInPlace": {
+        "@id": "https://drdivyaplasticsurgeon.com/#aig-hospitals-banjara-hills"
+      },
+      "employee": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Hyderabad"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://drdivyaplasticsurgeon.com/#location-care",
+      "name": "Dr. Divya Sai Narsingam – Plastic Surgery Consultation, Aura Aesthetics & CARE Hospitals Gachibowli",
+      "url": "https://drdivyaplasticsurgeon.com/contactus",
+      "image": "https://drdivyaplasticsurgeon.com/images/img/DR%20Divya.jpeg",
+      "telephone": "+91-99001-35489",
+      "email": "drdivyaplasticsurgeon@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room No. 212, Aura Aesthetics, CARE Hospitals HITEC City, Old Mumbai Highway, Gachibowli",
+        "addressLocality": "Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500032",
+        "addressCountry": "IN"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=CARE+Hospitals+Gachibowli+Hyderabad",
+      "medicalSpecialty": "https://schema.org/PlasticSurgery",
+      "isAcceptingNewPatients": true,
+      "containedInPlace": {
+        "@id": "https://drdivyaplasticsurgeon.com/#care-hospitals-hitec-city"
+      },
+      "employee": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Hyderabad"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://drdivyaplasticsurgeon.com/#aig-hospitals-banjara-hills",
+      "name": "AIG Hospitals, Banjara Hills",
+      "url": "https://www.aighospitals.com/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Banjara Hills, Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500034",
+        "addressCountry": "IN"
+      }
+    },
+    {
+      "@type": "Hospital",
+      "@id": "https://drdivyaplasticsurgeon.com/#care-hospitals-hitec-city",
+      "name": "CARE Hospitals, HITEC City (Gachibowli)",
+      "url": "https://www.carehospitals.com/",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Old Mumbai Highway, near Cyberabad Police Commissionerate",
+        "addressLocality": "Gachibowli, Hyderabad",
+        "addressRegion": "Telangana",
+        "postalCode": "500032",
+        "addressCountry": "IN"
+      }
+    }
+  ]
+}

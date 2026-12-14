@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery",
+      "name": "Can You Breastfeed After Breast Surgery? | Dr. Divya Sai Narsingam",
+      "description": "Can you breastfeed after breast augmentation, reduction, a breast lift, or benign lump removal? Learn how surgery may affect milk supply and what to discuss with your surgeon.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/628ae0477e0fe679ab74.jpeg"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Breastfeeding after breast surgery"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-11-25",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#article",
+      "headline": "Can You Breastfeed After Breast Surgery?",
+      "description": "Can you breastfeed after breast augmentation, reduction, a breast lift, or benign lump removal? Learn how surgery may affect milk supply and what to discuss with your surgeon.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/628ae0477e0fe679ab74.jpeg"
+      ],
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1037,
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Breastfeeding after breast surgery"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Can You Breastfeed After Breast Surgery?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery"
+        }
+      ]
+    }
+  ]
+}

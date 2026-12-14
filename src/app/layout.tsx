@@ -4,8 +4,10 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import FloatingActions from "@/components/ui/FloatingActions";
+import JsonLd from "@/components/JsonLd";
 import { SiteContentProvider } from "@/components/site/SiteContentProvider";
 import { getStoredSiteContent } from "@/lib/site-content-store";
+import sitewide from "@/schema-json/00-sitewide-root-layout.json";
 
 export const dynamic = "force-dynamic";
 
@@ -64,6 +66,7 @@ export default async function RootLayout({
         </Script>
       </head>
       <body>
+        <JsonLd data={sitewide} />
         <SiteContentProvider initialEnvelope={initialEnvelope}>
           <Navbar />
           <main>{children}</main>

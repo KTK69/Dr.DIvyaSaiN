@@ -1,0 +1,311 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog",
+      "name": "Plastic Surgery Blog | Dr. Divya Sai Narsingam",
+      "description": "Clinical insights, patient education, and treatment explainers by Dr. Divya Sai Narsingam.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog#breadcrumb"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+      "url": "https://drdivyaplasticsurgeon.com/blog",
+      "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+      "description": "Clinical insights, patient education, and treatment explainers by Dr. Divya Sai Narsingam.",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "inLanguage": "en-IN",
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery#article",
+          "headline": "Breast Reconstruction Surgery",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#article",
+          "headline": "Breast Reconstruction After Mastectomy",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular#article",
+          "headline": "Why Dimple Creation Is One of the Most Loved Cosmetic Procedures",
+          "url": "https://drdivyaplasticsurgeon.com/blog/why-dimple-creation-is-popular"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/buccal-fat-removal#article",
+          "headline": "Buccal Fat Removal",
+          "url": "https://drdivyaplasticsurgeon.com/blog/buccal-fat-removal"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/lip-reduction-surgery#article",
+          "headline": "Lip Reduction Surgery: The Complete Guide for Balanced, Natural Lips",
+          "url": "https://drdivyaplasticsurgeon.com/blog/lip-reduction-surgery"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/face-slimming-without-filters#article",
+          "headline": "Face Slimming Without Filters",
+          "url": "https://drdivyaplasticsurgeon.com/blog/face-slimming-without-filters"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/natural-vs-artificial-dimples#article",
+          "headline": "Natural vs Artificial Dimples",
+          "url": "https://drdivyaplasticsurgeon.com/blog/natural-vs-artificial-dimples"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/from-baby-face-to-bold-look-buccal#article",
+          "headline": "From Baby Face to Bold Look Buccal",
+          "url": "https://drdivyaplasticsurgeon.com/blog/from-baby-face-to-bold-look-buccal"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/slim-face-confident-smile#article",
+          "headline": "Slim Face, Confident Smile",
+          "url": "https://drdivyaplasticsurgeon.com/blog/slim-face-confident-smile"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#article",
+          "headline": "Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026)",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-surgery-in-hyderabad#article",
+          "headline": "Breast Reduction Surgery in Hyderabad – Cost, Recovery & Results at AIG Hospital, Banjara Hills",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-surgery-in-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#article",
+          "headline": "Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#article",
+          "headline": "Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy-in-hyderabad#article",
+          "headline": "Breast Reconstruction After Mastectomy in Hyderabad – Immediate vs Delayed: What Patients Ask Most",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy-in-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#article",
+          "headline": "How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide)",
+          "url": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#article",
+          "headline": "Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery#article",
+          "headline": "5 Signs You May Need Breast Reduction Surgery – Dr. Divya Explains",
+          "url": "https://drdivyaplasticsurgeon.com/blog/5-signs-you-may-need-breast-reduction-surgery"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#article",
+          "headline": "Nipple Reconstruction After Mastectomy – What It Involves and What to Expect",
+          "url": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-surgery-and-breastfeeding#article",
+          "headline": "Breast Surgery and Breastfeeding: What Every Patient in India Needs to Know",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-surgery-and-breastfeeding"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad#article",
+          "headline": "Oncoplastic Breast Surgery in Hyderabad – Treating Cancer Without Losing Your Shape",
+          "url": "https://drdivyaplasticsurgeon.com/blog/oncoplastic-breast-surgery-in-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-surgery-myths-vs-facts#article",
+          "headline": "Breast Surgery Myths vs Facts – 10 Things Patients in Hyderabad Get Wrong",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-surgery-myths-vs-facts"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#article",
+          "headline": "One Surgery, Two Benefits: Hernia Repair + Flat Tummy Transformation",
+          "url": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#article",
+          "headline": "Implant vs Flap Breast Reconstruction: Which Is Right for You?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#article",
+          "headline": "What Is Delayed Breast Reconstruction? A Surgeon Explains",
+          "url": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#article",
+          "headline": "Skin Graft Complications — Causes, Warning Signs & How to Avoid Them",
+          "url": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost#article",
+          "headline": "Ear Lobe Reduction Surgery: Procedure, Benefits, Recovery & Cost",
+          "url": "https://drdivyaplasticsurgeon.com/blog/ear-lobe-reduction-surgery-procedure-benefits-recovery-and-cost"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor#article",
+          "headline": "Finger Tip Injury: When Should You See a Doctor?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/finger-tip-injury-when-should-you-see-a-doctor"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#article",
+          "headline": "Am I a Candidate for Breast Reduction? | Hyderabad Surgeon",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-procedure-scars-hyderabad#article",
+          "headline": "Breast Reduction Procedure, Scars & Surgery Time | Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-procedure-scars-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad#article",
+          "headline": "Breast Reduction Recovery & Long-Term Results | Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-results-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#article",
+          "headline": "Breast Reduction Cost, Risks & Insurance in Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#article",
+          "headline": "A Remarkable Surgical Achievement: Replantation of a Completely Severed Forearm in a 19-Year-Old",
+          "url": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#article",
+          "headline": "Diwali Burns: First Aid, Precautions & Treatment in Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/why-early-wound-treatment-matters#article",
+          "headline": "Why Early Wound Treatment Matters",
+          "url": "https://drdivyaplasticsurgeon.com/blog/why-early-wound-treatment-matters"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/does-every-wound-need-stitches#article",
+          "headline": "Does Every Wound Need Stitches?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/does-every-wound-need-stitches"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/blog-can-a-serious-burn-be-painless#article",
+          "headline": "Can a Serious Burn Be Painless?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/blog-can-a-serious-burn-be-painless"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#article",
+          "headline": "Can Reconstructive Surgery Restore Normal Function?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#article",
+          "headline": "Do Breast Implants Have an Expiry Date?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery#article",
+          "headline": "Can You Breastfeed After Breast Surgery?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/can-you-breastfeed-after-breast-surgery"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#article",
+          "headline": "Gynecomastia vs Chest Fat: What's the Difference?",
+          "url": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#article",
+          "headline": "Does Medical Insurance Cover Plastic Surgery? | Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad"
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://drdivyaplasticsurgeon.com/blog/does-hair-transplant-last-lifetime-hyderabad#article",
+          "headline": "Does a Hair Transplant Last a Lifetime? | Hyderabad",
+          "url": "https://drdivyaplasticsurgeon.com/blog/does-hair-transplant-last-lifetime-hyderabad"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        }
+      ]
+    }
+  ]
+}

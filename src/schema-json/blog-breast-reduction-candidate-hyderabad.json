@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad",
+      "name": "Am I a Candidate for Breast Reduction? | Hyderabad Surgeon | Dr. Divya Sai Narsingam",
+      "description": "Is breast reduction right for you? Dr. Divya Sai Narsingam answers 8 key questions on candidacy, timing, cup size and alternatives. Book in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/fb6312987a5a64755f98.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-09-24",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#article",
+      "headline": "Am I a Candidate for Breast Reduction? | Hyderabad Surgeon",
+      "description": "Is breast reduction right for you? Dr. Divya Sai Narsingam answers 8 key questions on candidacy, timing, cup size and alternatives. Book in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/fb6312987a5a64755f98.jpeg"
+      ],
+      "datePublished": "2026-09-24",
+      "dateModified": "2026-09-24",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1435,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Am I a Candidate for Breast Reduction? | Hyderabad Surgeon",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-candidate-hyderabad"
+        }
+      ]
+    }
+  ]
+}

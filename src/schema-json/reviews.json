@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/reviews#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/reviews",
+      "name": "Patient Reviews & Testimonials | Dr. Divya Sai Narsingam",
+      "description": "Read patient reviews for reconstructive and cosmetic procedures by Dr. Divya Sai Narsingam at CARE Hospitals, Hyderabad,AIG Hospitals, Banjara Hills, Hyderabad",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/reviews#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/reviews#video-ysz5S6PUM-U"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://drdivyaplasticsurgeon.com/reviews#video-ysz5S6PUM-U",
+      "name": "Featured Patient Experience – Dr. Divya Sai Narsingam",
+      "description": "A patient shares their treatment journey and recovery with Dr. Divya Sai Narsingam, shared with consent.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/ysz5S6PUM-U/hqdefault.jpg"
+      ],
+      "uploadDate": "REPLACE_WITH_YOUTUBE_PUBLISH_DATE",
+      "contentUrl": "https://www.youtube.com/watch?v=ysz5S6PUM-U",
+      "embedUrl": "https://www.youtube.com/embed/ysz5S6PUM-U",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/reviews#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Patient Testimonials",
+          "item": "https://drdivyaplasticsurgeon.com/reviews"
+        }
+      ]
+    }
+  ]
+}

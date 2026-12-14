@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck",
+      "name": "Tummy Tuck (Abdominoplasty) in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Removing excess abdominal skin and tightening the abdominal wall. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/7bda676b06f9afa17d53.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Diastasis recti"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Excess abdominal skin"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Ventral hernia"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#procedure",
+      "name": "Tummy Tuck (Abdominoplasty)",
+      "alternateName": [
+        "Abdominoplasty",
+        "Mini Tummy Tuck"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck",
+      "description": "Abdominoplasty addresses excess skin and fat in the abdomen — a concern commonly following significant weight loss or post-pregnancy changes. The procedure tightens the rectus muscles if diastasis (separation) exists, removes the lower abdominal apron, and repositions the umbilicus for a smooth, firm contour.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Abdomen",
+      "howPerformed": "Full, mini, and extended abdominoplasty options; Rectus muscle plication for diastasis repair; Combined with liposuction for optimal contouring; Low, concealable scar placement.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/7bda676b06f9afa17d53.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who should consider a tummy tuck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "People with loose abdominal skin and separated abdominal muscles (diastasis recti) after pregnancy or major weight loss, who are close to a stable weight and do not smoke."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a hernia be repaired during a tummy tuck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Umbilical and some ventral hernias can be repaired in the same operation as the muscle repair, giving a stronger abdominal wall and a flatter contour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the recovery time after abdominoplasty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients return to desk work in 2 to 3 weeks. A compression garment is worn for about 6 weeks, and heavy lifting is avoided for 6 to 8 weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a tummy tuck a weight-loss surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A tummy tuck removes excess skin and tightens muscle; it is not a substitute for weight loss. It gives the best results when you are near your ideal weight."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tummy Tuck (Abdominoplasty)",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck"
+        }
+      ]
+    }
+  ]
+}

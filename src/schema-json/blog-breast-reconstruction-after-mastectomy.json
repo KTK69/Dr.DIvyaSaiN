@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy",
+      "name": "Breast Reconstruction After Mastectomy | Dr. Divya Sai Narsingam",
+      "description": "Breast Reconstruction After Mastectomy: A Complete Patient Guide By Dr. Divya Sai Narsingam, MCh (Plastic Surgery)",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/a37287bd290d5843d555.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-05",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#article",
+      "headline": "Breast Reconstruction After Mastectomy",
+      "description": "Breast Reconstruction After Mastectomy: A Complete Patient Guide By Dr. Divya Sai Narsingam, MCh (Plastic Surgery)",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/a37287bd290d5843d555.png"
+      ],
+      "datePublished": "2026-06-05",
+      "dateModified": "2026-06-05",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1336,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reconstruction After Mastectomy",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-after-mastectomy"
+        }
+      ]
+    }
+  ]
+}

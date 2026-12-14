@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills",
+      "name": "Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026) | Dr. Divya Sai Narsingam",
+      "description": "Read about Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026) by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/f335300fd352a1428489.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-10",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#article",
+      "headline": "Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026)",
+      "description": "Read about Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026) by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/f335300fd352a1428489.png"
+      ],
+      "datePublished": "2026-06-10",
+      "dateModified": "2026-06-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 640,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reconstruction Surgery in Banjara Hills, Hyderabad – Your Complete Guide (2026)",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reconstruction-surgery-in-banjarahills"
+        }
+      ]
+    }
+  ]
+}

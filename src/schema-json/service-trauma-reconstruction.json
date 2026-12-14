@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction",
+      "name": "Trauma Reconstruction in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Restoring tissue and function following accidents, burns, or injuries. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/3769ee0cb3b1d224a59c.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Traumatic wound"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Burn injury"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Degloving injury"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#procedure",
+      "name": "Trauma Reconstruction",
+      "alternateName": [
+        "Post-traumatic Reconstruction",
+        "Burn Reconstruction"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction",
+      "description": "Traumatic wounds — whether from road accidents, industrial injuries, burns, or degloving — often require complex reconstructive approaches. Dr. Narsingam specialises in acute wound management, skin grafting, local and regional flap coverage, and staged reconstruction to restore function and minimise deformity.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Skin and soft tissue of the face, limbs and trunk",
+      "howPerformed": "Acute traumatic wound management; Split-thickness and full-thickness skin grafting; Local and pedicled flap coverage; Burn contracture release and resurfacing.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/3769ee0cb3b1d224a59c.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What injuries need trauma reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Road traffic and industrial injuries, degloving injuries, deep burns, open fractures with exposed bone, and wounds that cannot be closed directly often need reconstruction with skin grafts or flaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon should a serious wound be seen by a plastic surgeon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As early as possible, ideally within hours. Early cleaning and coverage lower the risk of infection, tissue loss and stiffness, and improve the final function and appearance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a skin graft and a flap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A skin graft is a thin layer of skin moved to a wound bed that already has a good blood supply. A flap moves skin, fat or muscle with its own blood supply and is used for deeper wounds or exposed bone, tendon or implants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can old burn scars and contractures be corrected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Contracture release with grafts or local flaps, scar revision and resurfacing can improve movement and appearance, even years after the original burn."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Trauma Reconstruction",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction"
+        }
+      ]
+    }
+  ]
+}

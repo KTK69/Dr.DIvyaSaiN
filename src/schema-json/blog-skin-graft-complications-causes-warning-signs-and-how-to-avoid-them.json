@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them",
+      "name": "Skin Graft Complications — Causes, Warning Signs & How to Avoid Them | Dr. Divya Sai Narsingam",
+      "description": "Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains why skin grafts fail, the early warning signs, and what patients can do to get the best result.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/92f002809e8793ea56ce.jpg"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Skin graft complications"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-08-12",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#article",
+      "headline": "Skin Graft Complications — Causes, Warning Signs & How to Avoid Them",
+      "description": "Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains why skin grafts fail, the early warning signs, and what patients can do to get the best result.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/92f002809e8793ea56ce.jpg"
+      ],
+      "datePublished": "2026-08-12",
+      "dateModified": "2026-08-12",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1412,
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Skin graft complications"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Skin Graft Complications — Causes, Warning Signs & How to Avoid Them",
+          "item": "https://drdivyaplasticsurgeon.com/blog/skin-graft-complications-causes-warning-signs-and-how-to-avoid-them"
+        }
+      ]
+    }
+  ]
+}

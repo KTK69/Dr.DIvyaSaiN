@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery",
+      "name": "Facial Plastic Surgery in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Reconstructive and aesthetic procedures of the face and facial structures. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/fbc95bef1bc24588efd5.jpeg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Facial scar"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Eyelid ptosis"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Prominent ears"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#procedure",
+      "name": "Facial Plastic Surgery",
+      "alternateName": [
+        "Facial Reconstructive and Aesthetic Surgery"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery",
+      "description": "Facial plastic surgery encompasses both reconstructive procedures — scar revision, correction of post-traumatic deformity, eyelid surgery — and aesthetic enhancements performed with natural results as the priority. Every facial procedure is tailored to the individual's anatomy and goals.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Face, eyelids, nose and ears",
+      "howPerformed": "Scar revision and resurfacing; Blepharoplasty (eyelid correction); Rhinoplasty (nose reshaping); Ear correction (otoplasty).",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/fbc95bef1bc24588efd5.jpeg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which procedures are part of facial plastic surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scar revision, blepharoplasty (eyelid surgery), rhinoplasty, otoplasty (ear correction), correction of post-traumatic deformity, lip and ear lobe procedures, dimple creation and buccal fat removal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is facial plastic surgery done under general or local anaesthesia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Smaller procedures such as scar revision, ear lobe repair or dimple creation are often done under local anaesthesia. Larger procedures such as rhinoplasty are usually done under general anaesthesia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does swelling last after facial surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most visible swelling and bruising settle within 1 to 3 weeks. Subtle swelling, especially after rhinoplasty, can take several months to resolve fully."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can old scars on the face be improved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Surgical scar revision, combined where needed with laser, silicone therapy or steroid injections, can make scars flatter, narrower and less noticeable."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Facial Plastic Surgery",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery"
+        }
+      ]
+    }
+  ]
+}

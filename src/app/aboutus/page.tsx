@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import AboutPageContent from "@/components/about/AboutPageContent";
-import JsonLd from "@/components/seo/JsonLd";
 import { getEditablePageMetadata } from "@/lib/page-metadata";
-import { buildPhysicianJsonLd } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import schema from "@/schema-json/about.json";
 
 export async function generateMetadata(): Promise<Metadata> {
   return getEditablePageMetadata("aboutUs");
@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function AboutUsPage() {
   return (
     <>
-      <JsonLd data={buildPhysicianJsonLd()} />
+      <JsonLd data={schema} />
       <AboutPageContent />
     </>
   );

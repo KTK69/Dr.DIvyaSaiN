@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction",
+      "name": "Gynecomastia Reduction in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Surgical correction of enlarged male breast tissue for a flatter chest. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/0708374cde378a7a8c08.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Gynecomastia"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#procedure",
+      "name": "Gynecomastia Reduction",
+      "alternateName": [
+        "Gynecomastia Surgery",
+        "Male Breast Reduction"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction",
+      "description": "Gynecomastia — the development of glandular breast tissue in males — can cause significant psychological distress. After excluding hormonal or pharmacological causes, surgical treatment combines glandular excision with liposuction to achieve a flat, masculine chest contour.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Male chest",
+      "howPerformed": "Thorough endocrine and pharmacological workup; Glandular excision via periareolar incision; Liposuction for adipose component; Skin tightening for severe cases with skin excess.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/0708374cde378a7a8c08.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I know if I have gynecomastia or just chest fat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gynecomastia is enlargement of glandular breast tissue and often feels firm or rubbery under the nipple. Chest fat (pseudogynecomastia) is softer and reduces with weight loss. A clinical examination, and sometimes an ultrasound, confirms it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is gynecomastia treated surgically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Surgery usually combines liposuction to remove fat with excision of the glandular tissue through a small incision at the edge of the areola. Excess skin is removed in more severe cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is gynecomastia surgery permanent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Removed gland tissue does not return. Significant weight gain, steroid use or certain medications can cause new enlargement, so these should be avoided."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is recovery after gynecomastia surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most men return to work in 3 to 7 days and wear a compression vest for about 4 to 6 weeks. Gym training is usually resumed gradually after 3 to 4 weeks."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gynecomastia Reduction",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction"
+        }
+      ]
+    }
+  ]
+}

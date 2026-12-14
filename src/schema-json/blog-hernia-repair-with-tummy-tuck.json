@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck",
+      "name": "One Surgery, Two Benefits: Hernia Repair + Flat Tummy Transformation | Dr. Divya Sai Narsingam",
+      "description": "Read about One Surgery, Two Benefits:  Hernia Repair + Flat Tummy Transformation  by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/dce773fd7c10b534504c.jpg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Abdominoplasty with hernia repair"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-07-04",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#article",
+      "headline": "One Surgery, Two Benefits: Hernia Repair + Flat Tummy Transformation",
+      "description": "Read about One Surgery, Two Benefits:  Hernia Repair + Flat Tummy Transformation  by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/dce773fd7c10b534504c.jpg"
+      ],
+      "datePublished": "2026-07-04",
+      "dateModified": "2026-07-04",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 2662,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Abdominoplasty with hernia repair"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "One Surgery, Two Benefits: Hernia Repair + Flat Tummy Transformation",
+          "item": "https://drdivyaplasticsurgeon.com/blog/hernia-repair-with-tummy-tuck"
+        }
+      ]
+    }
+  ]
+}

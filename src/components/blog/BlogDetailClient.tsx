@@ -2,12 +2,10 @@
 
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import JsonLd from "@/components/seo/JsonLd";
 import RichText from "@/components/ui/RichText";
 import { useSiteContent } from "@/components/site/SiteContentProvider";
 import { getBlogRouteSlug, normalizeBlogSlug } from "@/lib/blog-links";
 import { getBlogDisplayTitle, getBlogPreviewText, isPreviewAlreadyInContent } from "@/lib/blog-preview";
-import { buildBlogJsonLd } from "@/lib/seo";
 import type { Blog } from "@/types/content";
 
 interface Props {
@@ -49,8 +47,6 @@ export default function BlogDetailClient({ slug, serverBlog }: Props) {
 
   return (
     <>
-      {!serverBlog && localBlog ? <JsonLd data={buildBlogJsonLd(localBlog)} /> : null}
-
       <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 lg:pt-24 pb-16">
         {publishedAt ? (
           <p className="text-xs uppercase tracking-widest text-(--foreground-subtle) mb-3">

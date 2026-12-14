@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad",
+      "name": "Does Medical Insurance Cover Plastic Surgery? | Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Find out whether health insurance covers plastic surgery, including reconstructive surgery, breast reduction, and procedures following accidents.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/50b5b812713ebe8fbc21.jpeg"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Health insurance for plastic surgery"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-05",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#article",
+      "headline": "Does Medical Insurance Cover Plastic Surgery? | Hyderabad",
+      "description": "Find out whether health insurance covers plastic surgery, including reconstructive surgery, breast reduction, and procedures following accidents.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/50b5b812713ebe8fbc21.jpeg"
+      ],
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1169,
+      "about": {
+        "@type": "Thing",
+        "name": "Health insurance for plastic surgery"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Does Medical Insurance Cover Plastic Surgery? | Hyderabad",
+          "item": "https://drdivyaplasticsurgeon.com/blog/does-medical-insurance-cover-plastic-surgery-hyderabad"
+        }
+      ]
+    }
+  ]
+}

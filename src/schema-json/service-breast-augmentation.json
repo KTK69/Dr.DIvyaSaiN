@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation",
+      "name": "Breast Augmentation in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Enhancing breast volume and shape using implants or fat transfer. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/a75f712eb0b93851f208.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Small breasts"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Breast asymmetry"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#procedure",
+      "name": "Breast Augmentation",
+      "alternateName": [
+        "Augmentation Mammoplasty",
+        "Breast Implants",
+        "Fat Transfer Breast Augmentation"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation",
+      "description": "Breast augmentation increases breast size and improves symmetry using silicone gel or cohesive implants placed in a precise surgical pocket. Dr. Narsingam takes a conservative, patient-centred approach — the goal is a natural, proportionate outcome that suits the individual's frame.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Breast",
+      "howPerformed": "Silicone gel implant selection and sizing; Submuscular and dual-plane placement; Scar minimisation with inframammary or periareolar incisions; Fat transfer augmentation for modest size change.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/a75f712eb0b93851f208.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between implant and fat transfer breast augmentation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Implants give a predictable, larger increase in size. Fat transfer uses your own fat taken by liposuction and suits patients who want a modest, natural increase, but some of the fat may not survive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do breast implants last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Modern implants do not have a fixed expiry date. Many last 10 to 15 years or longer, but they are not lifetime devices, and replacement is needed if problems such as rupture or capsular contracture occur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is recovery after breast augmentation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients return to desk work in about 1 week and to normal activity in 2 to 3 weeks. Heavy lifting and strenuous exercise are usually avoided for about 6 weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I breastfeed after breast augmentation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many women can breastfeed after augmentation, especially when an inframammary incision is used and the gland is not disturbed. Discuss future pregnancy plans during your consultation."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Augmentation",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation"
+        }
+      ]
+    }
+  ]
+}

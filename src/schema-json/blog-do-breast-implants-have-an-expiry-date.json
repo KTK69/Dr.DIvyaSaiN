@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date",
+      "name": "Do Breast Implants Have an Expiry Date? | Dr. Divya Sai Narsingam",
+      "description": "Do breast implants expire after 10 years? Learn how long implants may last, warning signs of complications, recommended monitoring, and when replacement may be needed.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/7161d1564590c38cb552.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast implants"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-11-25",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#article",
+      "headline": "Do Breast Implants Have an Expiry Date?",
+      "description": "Do breast implants expire after 10 years? Learn how long implants may last, warning signs of complications, recommended monitoring, and when replacement may be needed.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/7161d1564590c38cb552.jpeg"
+      ],
+      "datePublished": "2026-11-25",
+      "dateModified": "2026-11-25",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1001,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast implants"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Do Breast Implants Have an Expiry Date?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/do-breast-implants-have-an-expiry-date"
+        }
+      ]
+    }
+  ]
+}

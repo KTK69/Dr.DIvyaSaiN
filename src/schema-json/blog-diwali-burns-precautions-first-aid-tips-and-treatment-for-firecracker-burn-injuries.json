@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries",
+      "name": "Diwali Burns: First Aid, Precautions & Treatment in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Learn Diwali burn precautions, firecracker burn first aid, symptoms and treatment options. Consult Dr. Divya Sai Narsingam, Plastic Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/997959ed642fa3e9009f.jpeg"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Burn injury"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-11-03",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#article",
+      "headline": "Diwali Burns: First Aid, Precautions & Treatment in Hyderabad",
+      "description": "Learn Diwali burn precautions, firecracker burn first aid, symptoms and treatment options. Consult Dr. Divya Sai Narsingam, Plastic Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/997959ed642fa3e9009f.jpeg"
+      ],
+      "datePublished": "2026-11-03",
+      "dateModified": "2026-11-03",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1719,
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Burn injury"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Diwali Burns: First Aid, Precautions & Treatment in Hyderabad",
+          "item": "https://drdivyaplasticsurgeon.com/blog/diwali-burns-precautions-first-aid-tips-and-treatment-for-firecracker-burn-injuries"
+        }
+      ]
+    }
+  ]
+}

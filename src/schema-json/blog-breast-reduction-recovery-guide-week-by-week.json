@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week",
+      "name": "Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery | Dr. Divya Sai Narsingam",
+      "description": "Read about Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/b3e79df61e2a6e3b0e2d.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#article",
+      "headline": "Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery",
+      "description": "Read about Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/b3e79df61e2a6e3b0e2d.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 479,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reduction Recovery Guide – Week by Week: What to Expect After Surgery",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-recovery-guide-week-by-week"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains",
+      "name": "What Is Delayed Breast Reconstruction? A Surgeon Explains | Dr. Divya Sai Narsingam",
+      "description": "Delayed breast reconstruction can happen months or years after mastectomy. Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains who it suits and what to expect.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/9677e0991935b43cccc5.jpg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-08-12",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#article",
+      "headline": "What Is Delayed Breast Reconstruction? A Surgeon Explains",
+      "description": "Delayed breast reconstruction can happen months or years after mastectomy. Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains who it suits and what to expect.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/9677e0991935b43cccc5.jpg"
+      ],
+      "datePublished": "2026-08-12",
+      "dateModified": "2026-08-12",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1314,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reconstruction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What Is Delayed Breast Reconstruction? A Surgeon Explains",
+          "item": "https://drdivyaplasticsurgeon.com/blog/what-is-delayed-breast-reconstruction-a-surgeon-explains"
+        }
+      ]
+    }
+  ]
+}

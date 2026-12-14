@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction",
+      "name": "Breast Reconstruction in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Restoring breast shape and symmetry after mastectomy or lumpectomy. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/6e55d39f26c20fde7f9a.jpeg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Breast cancer"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Mastectomy"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#procedure",
+      "name": "Breast Reconstruction",
+      "alternateName": [
+        "Breast Reconstruction after Mastectomy"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction",
+      "description": "Breast reconstruction is a deeply personal procedure that restores the breast mound following mastectomy or significant lumpectomy. Options include implant-based reconstruction, autologous tissue reconstruction using flaps (TRAM, DIEP, LD), and oncoplastic techniques that combine cancer resection with volume replacement.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Breast",
+      "howPerformed": "Implant-based (tissue expander to implant) reconstruction; Autologous flap reconstruction (LD, TRAM); Nipple and areola reconstruction; Symmetry correction of the opposite breast.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/6e55d39f26c20fde7f9a.jpeg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the options for breast reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The main options are implant-based reconstruction, often staged with a tissue expander, and autologous (flap) reconstruction using your own tissue, such as an LD or abdominal flap. Fat grafting and nipple-areola reconstruction are used to refine the result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it better to have immediate or delayed breast reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Immediate reconstruction is done during the mastectomy and avoids a period without a breast. Delayed reconstruction suits patients who need radiotherapy first or want more time to decide. Both can give natural results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is recovery after breast reconstruction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients go home within a few days. Implant reconstruction usually allows normal daily activity in about 2 to 4 weeks, while flap reconstruction may take 6 to 8 weeks. Your surgeon will give a plan for your specific procedure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is breast reconstruction covered by insurance in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Breast reconstruction after cancer surgery is reconstructive, so many health insurance policies cover it. Coverage depends on your policy, so check with your insurer and the hospital insurance desk before surgery."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reconstruction",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction"
+        }
+      ]
+    }
+  ]
+}

@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageWrapper from "@/components/ui/PageWrapper";
-import JsonLd from "@/components/seo/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { buildBreadcrumbJsonLd, buildFaqJsonLd, SITE_URL } from "@/lib/seo";
 import { buildWhatsAppLink } from "@/lib/communication";
 import { getEditablePageMetadata } from "@/lib/page-metadata";
 import { getStoredSiteContent } from "@/lib/site-content-store";
-
-const pagePath = "/plastic-surgeon-banjarahills";
+import schema from "@/schema-json/location-banjarahills.json";
 
 export async function generateMetadata(): Promise<Metadata> {
   return getEditablePageMetadata("banjaraHills");
@@ -63,18 +61,9 @@ export default async function PlasticSurgeonBanjaraHillsPage() {
     "Hello Dr. Divya Sai Narsingam, I would like to book a consultation at AIG Hospitals, Banjara Hills & Aura Aesthetics & CARE Hospitals, Gachibowli.",
   );
 
-  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
-    { name: "Home", url: SITE_URL },
-    {
-      name: "Plastic Surgeon in Banjara Hills",
-      url: `${SITE_URL}${pagePath}`,
-    },
-  ]);
-
   return (
     <PageWrapper>
-      <JsonLd data={breadcrumbJsonLd} />
-      <JsonLd data={buildFaqJsonLd(page.faqItems)} />
+      <JsonLd data={schema} />
 
       <section className="pt-32 pb-16 lg:pt-24 border-b border-(--border) bg-(--bg-surface)">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function",
+      "name": "Can Reconstructive Surgery Restore Normal Function? | Dr. Divya Sai Narsingam",
+      "description": "Learn how reconstructive surgery can restore body function, what affects recovery, and how timely treatment and rehabilitation influence surgical outcomes.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/5dcde967b8f17015019a.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Reconstructive surgery"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-11-18",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#article",
+      "headline": "Can Reconstructive Surgery Restore Normal Function?",
+      "description": "Learn how reconstructive surgery can restore body function, what affects recovery, and how timely treatment and rehabilitation influence surgical outcomes.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/5dcde967b8f17015019a.jpeg"
+      ],
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-11-18",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1505,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Reconstructive surgery"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Can Reconstructive Surgery Restore Normal Function?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/can-reconstructive-surgery-restore-normal-function"
+        }
+      ]
+    }
+  ]
+}

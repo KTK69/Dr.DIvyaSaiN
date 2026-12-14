@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring",
+      "name": "Body Lipocontouring in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Precise fat removal and reshaping of body contours through liposuction. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/8ae81cf51cec426c970e.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Localised fat deposits"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#procedure",
+      "name": "Body Lipocontouring",
+      "alternateName": [
+        "Liposuction",
+        "Body Contouring"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring",
+      "description": "Lipocontouring uses tumescent liposuction to selectively remove stubborn fat deposits that are resistant to diet and exercise. It is a body sculpting procedure — not a weight loss treatment — and works best when performed with attention to the body's natural curves and proportions.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Abdomen, flanks, thighs, arms and neck",
+      "howPerformed": "Abdomen, flanks, thighs, arms, and neck; Tumescent technique for safety and precision; High-definition contouring where appropriate; Fat transfer (lipofilling) to areas needing volume.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/8ae81cf51cec426c970e.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which areas can be treated with liposuction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common areas are the abdomen, flanks (love handles), thighs, upper arms, back, chin and neck, and male chest. Several areas can often be treated in one session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is liposuction a treatment for obesity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Liposuction is for stubborn localised fat that does not respond to diet and exercise. It works best for people near a healthy weight with good skin elasticity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is recovery after liposuction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most people return to work within a few days to a week. A compression garment is worn for several weeks, and swelling continues to settle over 2 to 3 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can removed fat come back after liposuction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treated fat cells do not grow back, but remaining fat cells can enlarge with weight gain. Keeping a stable weight preserves the result."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Body Lipocontouring",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageWrapper from "@/components/ui/PageWrapper";
+import JsonLd from "@/components/JsonLd";
+import schema from "@/schema-json/privacy-policy.json";
 
 export const metadata: Metadata = {
   title: "Privacy Policy - Dr. Divya Sai Narsingam, Hyderabad",
@@ -16,6 +18,7 @@ const LAST_UPDATED = "May 21, 2026";
 export default function PrivacyPolicyPage() {
   return (
     <PageWrapper>
+      <JsonLd data={schema} />
       <div className="pt-32 pb-16 lg:pt-24 border-b border-(--border) bg-(--bg-surface)">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold uppercase tracking-widest text-(--accent-gold) mb-3">

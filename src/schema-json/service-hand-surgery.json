@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery",
+      "name": "Hand Surgery in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Reconstructive and functional surgery of the hand and upper extremity. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/ef737fcda3f967f909f3.jpeg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Hand injury"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Tendon injury"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Nerve injury"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Fingertip injury"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#procedure",
+      "name": "Hand Surgery",
+      "alternateName": [
+        "Hand and Upper Limb Reconstruction"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery",
+      "description": "The hand is one of the most complex and functionally critical parts of the body. Hand surgery addresses traumatic injuries (tendon, nerve, and vessel lacerations), congenital anomalies, infections, and functional deficits following crush injuries or replantation.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Hand and upper limb",
+      "howPerformed": "Tendon repair and reconstruction; Nerve repair and grafting; Fingertip and composite tissue injuries; Post-traumatic hand rehabilitation planning.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/ef737fcda3f967f909f3.jpeg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What conditions are treated with hand surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tendon and nerve cuts, fingertip and nail bed injuries, crush injuries, finger amputations suitable for replantation, congenital differences such as syndactyly, and contractures after burns or trauma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is early treatment important for hand injuries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cut tendons retract and nerves scar over time, which makes later repair harder. Seeing a hand surgeon early gives the best chance of restoring movement, grip and sensation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I need physiotherapy after hand surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. Hand therapy with splints and guided exercises is essential after tendon, nerve and fracture surgery, and often continues for several weeks to protect the repair and prevent stiffness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a severed finger or hand be reattached?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In suitable cases, yes, using microsurgical replantation. Keep the amputated part wrapped in moist gauze inside a sealed bag placed on ice, never directly on ice, and reach a hospital with a microsurgery team quickly."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hand Surgery",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services",
+      "name": "Plastic Surgery Services Hyderabad | Reconstructive & Cosmetic | Dr. Divya Sai Narsingam",
+      "description": "Comprehensive plastic and reconstructive surgery services by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad and AIG Hospitals, Banjara Hills, Hyderabad,Breast reconstruction, onco reconstruction, cosmetic procedures and more.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services#list"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services#breadcrumb"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://drdivyaplasticsurgeon.com/services#list",
+      "name": "Plastic & Reconstructive Surgery Services in Hyderabad",
+      "numberOfItems": 14,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/onco-reconstruction",
+          "name": "Onco Reconstruction"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/breast-reconstruction",
+          "name": "Breast Reconstruction"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/trauma-reconstruction",
+          "name": "Trauma Reconstruction"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/hand-surgery",
+          "name": "Hand Surgery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/microvascular-surgery",
+          "name": "Microvascular Surgery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma",
+          "name": "Maxillofacial Trauma"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/facial-plastic-surgery",
+          "name": "Facial Plastic Surgery"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-augmentation",
+          "name": "Breast Augmentation"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-reduction",
+          "name": "Breast Reduction"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift",
+          "name": "Breast Lift (Mastopexy)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty",
+          "name": "Rhinoplasty"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/tummy-tuck",
+          "name": "Tummy Tuck (Abdominoplasty)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/body-lipocontouring",
+          "name": "Body Lipocontouring"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/gynecomastia-reduction",
+          "name": "Gynecomastia Reduction"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        }
+      ]
+    }
+  ]
+}

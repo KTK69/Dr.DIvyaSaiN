@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://drdivyaplasticsurgeon.com/drvideo#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/drvideo",
+      "name": "Doctor Videos & Educational Talks | Dr. Divya Sai Narsingam",
+      "description": "Explore doctor talk videos and educational patient guidance from Dr. Divya Sai Narsingam.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/drvideo#videos"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/drvideo#breadcrumb"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://drdivyaplasticsurgeon.com/drvideo#videos",
+      "name": "Doctor's Talk – educational videos by Dr. Divya Sai Narsingam",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "VideoObject",
+            "@id": "https://drdivyaplasticsurgeon.com/drvideo#video-lPo2_j7CHVU",
+            "name": "Introduction to Plastic and Reconstructive Surgery",
+            "description": "Dr. Divya Sai Narsingam introduces plastic and reconstructive surgery and when wounds need stitches or medical glue.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/lPo2_j7CHVU/hqdefault.jpg"
+            ],
+            "uploadDate": "REPLACE_WITH_YOUTUBE_PUBLISH_DATE",
+            "contentUrl": "https://www.youtube.com/shorts/lPo2_j7CHVU",
+            "embedUrl": "https://www.youtube.com/embed/lPo2_j7CHVU",
+            "author": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "publisher": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "inLanguage": "en-IN"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "VideoObject",
+            "@id": "https://drdivyaplasticsurgeon.com/drvideo#video-gnCHpclxnKY",
+            "name": "Behind the Scenes of Reconstructive Surgery",
+            "description": "A look at the daily challenges, decisions and precision involved in reconstructive surgery.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/gnCHpclxnKY/hqdefault.jpg"
+            ],
+            "uploadDate": "REPLACE_WITH_YOUTUBE_PUBLISH_DATE",
+            "contentUrl": "https://www.youtube.com/shorts/gnCHpclxnKY",
+            "embedUrl": "https://www.youtube.com/embed/gnCHpclxnKY",
+            "author": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "publisher": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "inLanguage": "en-IN"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "VideoObject",
+            "@id": "https://drdivyaplasticsurgeon.com/drvideo#video-flFvSFPTRsU",
+            "name": "Does a Hair Transplant Last a Lifetime?",
+            "description": "Transplanted hair can last for decades. Dr. Divya explains how donor hair quality and ongoing hair loss affect long-term results.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/flFvSFPTRsU/hqdefault.jpg"
+            ],
+            "uploadDate": "REPLACE_WITH_YOUTUBE_PUBLISH_DATE",
+            "contentUrl": "https://www.youtube.com/shorts/flFvSFPTRsU",
+            "embedUrl": "https://www.youtube.com/embed/flFvSFPTRsU",
+            "author": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "publisher": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "inLanguage": "en-IN"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "VideoObject",
+            "@id": "https://drdivyaplasticsurgeon.com/drvideo#video-a5t8BoOtKUI",
+            "name": "Does Medical Insurance Cover Plastic Surgery?",
+            "description": "Dr. Divya explains which plastic and reconstructive procedures health insurance may cover in India.",
+            "thumbnailUrl": [
+              "https://i.ytimg.com/vi/a5t8BoOtKUI/hqdefault.jpg"
+            ],
+            "uploadDate": "REPLACE_WITH_YOUTUBE_PUBLISH_DATE",
+            "contentUrl": "https://www.youtube.com/shorts/a5t8BoOtKUI",
+            "embedUrl": "https://www.youtube.com/embed/a5t8BoOtKUI",
+            "author": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "publisher": {
+              "@id": "https://drdivyaplasticsurgeon.com/#physician"
+            },
+            "inLanguage": "en-IN"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/drvideo#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Doctor's Talk",
+          "item": "https://drdivyaplasticsurgeon.com/drvideo"
+        }
+      ]
+    }
+  ]
+}

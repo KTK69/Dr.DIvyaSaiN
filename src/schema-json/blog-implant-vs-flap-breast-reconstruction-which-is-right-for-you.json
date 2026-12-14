@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you",
+      "name": "Implant vs Flap Breast Reconstruction: Which Is Right for You? | Dr. Divya Sai Narsingam",
+      "description": "Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains the real differences between implant and autologous tissue breast reconstruction.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/08e5b15cecc2e9271a2e.jpg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast implants"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-08-06",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#article",
+      "headline": "Implant vs Flap Breast Reconstruction: Which Is Right for You?",
+      "description": "Dr. Divya Sai Narsingam, plastic surgeon in Banjara Hills, Hyderabad, explains the real differences between implant and autologous tissue breast reconstruction.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/08e5b15cecc2e9271a2e.jpg"
+      ],
+      "datePublished": "2026-08-06",
+      "dateModified": "2026-08-06",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1361,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast implants"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Implant vs Flap Breast Reconstruction: Which Is Right for You?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/implant-vs-flap-breast-reconstruction-which-is-right-for-you"
+        }
+      ]
+    }
+  ]
+}

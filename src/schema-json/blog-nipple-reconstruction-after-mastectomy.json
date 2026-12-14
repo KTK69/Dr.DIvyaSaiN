@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy",
+      "name": "Nipple Reconstruction After Mastectomy – What It Involves and What to Expect | Dr. Divya Sai Narsingam",
+      "description": "Read about Nipple Reconstruction After Mastectomy – What It Involves and What to Expect by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/2ab20a1b0ea59eeed4d8.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Nipple reconstruction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#article",
+      "headline": "Nipple Reconstruction After Mastectomy – What It Involves and What to Expect",
+      "description": "Read about Nipple Reconstruction After Mastectomy – What It Involves and What to Expect by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/2ab20a1b0ea59eeed4d8.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 464,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Nipple reconstruction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Nipple Reconstruction After Mastectomy – What It Involves and What to Expect",
+          "item": "https://drdivyaplasticsurgeon.com/blog/nipple-reconstruction-after-mastectomy"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad",
+      "name": "Breast Reduction Cost, Risks & Insurance in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Is breast reduction safe, and what does it cost? Dr. Divya Sai Narsingam answers questions on risks, smoking, insurance, cup size and confidence in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/6fd3811726be09ced4d4.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-09-24",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#article",
+      "headline": "Breast Reduction Cost, Risks & Insurance in Hyderabad",
+      "description": "Is breast reduction safe, and what does it cost? Dr. Divya Sai Narsingam answers questions on risks, smoking, insurance, cup size and confidence in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/6fd3811726be09ced4d4.jpeg"
+      ],
+      "datePublished": "2026-09-24",
+      "dateModified": "2026-09-24",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 2047,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast reduction"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Reduction Cost, Risks & Insurance in Hyderabad",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-reduction-cost-risks-hyderabad"
+        }
+      ]
+    }
+  ]
+}

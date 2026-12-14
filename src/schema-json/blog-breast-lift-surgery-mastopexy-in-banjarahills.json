@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills",
+      "name": "Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It? | Dr. Divya Sai Narsingam",
+      "description": "Read about Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It? by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/ec96a5c665ede30f3117.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Mastopexy (breast lift)"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#article",
+      "headline": "Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It?",
+      "description": "Read about Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It? by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/ec96a5c665ede30f3117.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 511,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Mastopexy (breast lift)"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Lift Surgery (Mastopexy) in Banjara Hills, Hyderabad – When Do You Need It?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-lift-surgery-mastopexy-in-banjarahills"
+        }
+      ]
+    }
+  ]
+}

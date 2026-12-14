@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma",
+      "name": "Maxillofacial Trauma in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Surgical management of facial bone fractures and soft tissue injuries. Specialist reconstructive surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/ab6e5b1382b80a5be9ab.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Facial fracture"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Mandible fracture"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Orbital fracture"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Nasal fracture"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#procedure",
+      "name": "Maxillofacial Trauma",
+      "alternateName": [
+        "Facial Fracture Surgery",
+        "Facial Trauma Surgery"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma",
+      "description": "Maxillofacial trauma encompasses injuries to the bones and soft tissues of the face — including orbital fractures, nasal fractures, mandibular fractures, and complex panfacial injuries. Timely and accurate repair restores normal facial contour, occlusion, and eye protection.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Face and jaw",
+      "howPerformed": "Orbital floor and rim fracture repair; Nasal bone and septal fracture reduction; Mandibular fracture open reduction and fixation; Soft tissue laceration repair and scar management.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/ab6e5b1382b80a5be9ab.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What injuries are included in maxillofacial trauma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fractures of the jaw, cheekbone, eye socket and nose, along with cuts and soft tissue injuries of the face, usually from road accidents, falls, assaults or sports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are facial fractures treated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Displaced fractures are usually repositioned and fixed with small titanium plates and screws through hidden incisions. Some nasal and minor fractures can be set without open surgery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should facial fractures be operated on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many facial fractures are repaired within the first one to two weeks, once swelling settles. Injuries affecting vision, breathing or the bite need urgent assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will there be visible scars after facial trauma surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Incisions are placed inside the mouth, in natural skin creases or along the hairline where possible. Lacerations are repaired with fine plastic surgery techniques to keep scars as inconspicuous as possible."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Maxillofacial Trauma",
+          "item": "https://drdivyaplasticsurgeon.com/services/reconstructive/maxillofacial-trauma"
+        }
+      ]
+    }
+  ]
+}

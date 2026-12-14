@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift",
+      "name": "Breast Lift (Mastopexy) in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Lifting and reshaping the breasts for a firmer, more youthful contour. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/44e43210d76e86eeaef7.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Breast ptosis"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#procedure",
+      "name": "Breast Lift (Mastopexy)",
+      "alternateName": [
+        "Mastopexy",
+        "Breast Lift"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift",
+      "description": "A breast lift reshapes and elevates the breast tissue to restore a higher position and improved contour. The procedure can be tailored to mild or significant droop, and may be combined with augmentation or reduction depending on goals.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Breast",
+      "howPerformed": "Restores breast position and improves contour; Repositions the nipple-areola complex; Can be combined with augmentation or reduction; Scar pattern tailored to the degree of ptosis.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/44e43210d76e86eeaef7.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a breast lift do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A breast lift (mastopexy) raises and reshapes sagging breasts, removes excess skin and repositions the nipple and areola higher. It improves shape but does not add much volume on its own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a breast lift be combined with implants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A lift can be combined with breast augmentation, called augmentation-mastopexy, to restore both position and upper-breast fullness, often in a single operation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do breast lift results last?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Results are long-lasting, but ageing, pregnancy and weight changes can cause some sagging over time. Keeping a stable weight helps maintain the result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I wait until after having children for a breast lift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is often advised to wait until you have finished having children, because pregnancy and breastfeeding can change breast shape again."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Lift (Mastopexy)",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/breast-lift"
+        }
+      ]
+    }
+  ]
+}

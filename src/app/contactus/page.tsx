@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import PageWrapper from "@/components/ui/PageWrapper";
 import AppointmentForm from "@/components/contact/AppointmentForm";
-import JsonLd from "@/components/seo/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import WhatsAppSupportCard from "@/components/contact/WhatsAppSupportCard";
 import ContactPageHeader from "@/components/contact/ContactPageHeader";
 import LocationCard from "@/components/contact/LocationCard";
 import { getEditablePageMetadata } from "@/lib/page-metadata";
-import { buildSiteIdentityJsonLd } from "@/lib/seo";
+import schema from "@/schema-json/contactus.json";
 
 export async function generateMetadata(): Promise<Metadata> {
   return getEditablePageMetadata("contactUs");
@@ -15,7 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function ContactUsPage() {
   return (
     <PageWrapper>
-      <JsonLd data={buildSiteIdentityJsonLd()} />
+      <JsonLd data={schema} />
 
       <div className="pt-32 pb-20 border-b border-(--border) bg-(--bg-surface)">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

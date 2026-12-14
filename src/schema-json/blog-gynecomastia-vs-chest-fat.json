@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat",
+      "name": "Gynecomastia vs Chest Fat: What's the Difference? | Dr. Divya Sai Narsingam",
+      "description": "Learn the difference between gynecomastia and chest fat in men, understand common causes, and explore diagnosis and treatment options for enlarged male breasts.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/0bb5d4569c54cb252f72.jpeg"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Gynecomastia"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-05",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#article",
+      "headline": "Gynecomastia vs Chest Fat: What's the Difference?",
+      "description": "Learn the difference between gynecomastia and chest fat in men, understand common causes, and explore diagnosis and treatment options for enlarged male breasts.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/0bb5d4569c54cb252f72.jpeg"
+      ],
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 1152,
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Gynecomastia"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gynecomastia vs Chest Fat: What's the Difference?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/gynecomastia-vs-chest-fat"
+        }
+      ]
+    }
+  ]
+}

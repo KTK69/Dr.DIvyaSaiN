@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://drdivyaplasticsurgeon.com#webpage",
+      "url": "https://drdivyaplasticsurgeon.com",
+      "name": "Plastic & Reconstructive Surgeon in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Dr. Divya Sai Narsingam – MCh Plastic Surgery. Consultant at CARE Hospitals Gachibowli, Hyderabad and AIG Hospitals, Banjara hills, Hyderabad with 14+ years of experience in reconstructive and cosmetic surgery.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      }
+    }
+  ]
+}

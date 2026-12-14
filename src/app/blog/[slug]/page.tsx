@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import PageWrapper from "@/components/ui/PageWrapper";
-import JsonLd from "@/components/seo/JsonLd";
+import JsonLd from "@/components/JsonLd";
 import BlogDetailClient from "@/components/blog/BlogDetailClient";
 import { fetchBlogBySlug, fetchBlogs } from "@/lib/api";
 import { getBlogRouteSlug, normalizeBlogSlug } from "@/lib/blog-links";
-import { buildBlogJsonLd, buildBlogMetadata } from "@/lib/seo";
+import { loadSchemaForPath } from "@/lib/schema-map";
+import { buildBlogMetadata } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -61,9 +62,11 @@ export default async function BlogDetailsPage({ params }: Props) {
     permanentRedirect(`/blog/${canonicalSlug}`);
   }
 
+  const schema = await loadSchemaForPath(`/blog/${canonicalSlug}`);
+
   return (
     <PageWrapper>
-      <JsonLd data={buildBlogJsonLd(blog)} />
+      <JsonLd data={schema} />
       <BlogDetailClient slug={canonicalSlug} serverBlog={blog} />
     </PageWrapper>
   );

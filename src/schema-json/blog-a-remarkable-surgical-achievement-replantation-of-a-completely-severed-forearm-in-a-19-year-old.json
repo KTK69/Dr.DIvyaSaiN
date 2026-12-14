@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old",
+      "name": "A Remarkable Surgical Achievement: Replantation of a Completely Severed Forearm in a 19-Year-Old | Dr. Divya Sai Narsingam",
+      "description": "Dr. Divya Sai Narsingam contributed to the successful replantation of a completely severed forearm in a 19-year-old worker, highlighting her expertise in reconstructive and microvascular surgery.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/b4896bef318d05ae8237.jpeg"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Limb replantation"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-10-10",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#article",
+      "headline": "A Remarkable Surgical Achievement: Replantation of a Completely Severed Forearm in a 19-Year-Old",
+      "description": "Dr. Divya Sai Narsingam contributed to the successful replantation of a completely severed forearm in a 19-year-old worker, highlighting her expertise in reconstructive and microvascular surgery.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/b4896bef318d05ae8237.jpeg"
+      ],
+      "datePublished": "2026-10-10",
+      "dateModified": "2026-10-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 461,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Limb replantation"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "A Remarkable Surgical Achievement: Replantation of a Completely Severed Forearm in a 19-Year-Old",
+          "item": "https://drdivyaplasticsurgeon.com/blog/a-remarkable-surgical-achievement-replantation-of-a-completely-severed-forearm-in-a-19-year-old"
+        }
+      ]
+    }
+  ]
+}

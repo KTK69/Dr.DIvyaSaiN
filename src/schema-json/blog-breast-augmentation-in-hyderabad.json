@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad",
+      "name": "Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You? | Dr. Divya Sai Narsingam",
+      "description": "Read about Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You? by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/fdf6b8275aabe4ced06d.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast augmentation"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#article",
+      "headline": "Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You?",
+      "description": "Read about Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You? by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/fdf6b8275aabe4ced06d.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 495,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast augmentation"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Breast Augmentation in Hyderabad 2026 – Implants vs Fat Grafting: Which Is Right for You?",
+          "item": "https://drdivyaplasticsurgeon.com/blog/breast-augmentation-in-hyderabad"
+        }
+      ]
+    }
+  ]
+}

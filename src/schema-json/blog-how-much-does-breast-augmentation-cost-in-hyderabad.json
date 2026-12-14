@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad",
+      "name": "How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide) | Dr. Divya Sai Narsingam",
+      "description": "Read about How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide) by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/28282f5c2f94ac979068.png"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast augmentation"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#article"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-06-11",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#breadcrumb"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#article",
+      "headline": "How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide)",
+      "description": "Read about How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide) by Dr. Divya Sai Narsingam, Plastic & Reconstructive Surgeon in Hyderabad.",
+      "image": [
+        "https://drdivyaplasticsurgeon.com/uploads/28282f5c2f94ac979068.png"
+      ],
+      "datePublished": "2026-06-11",
+      "dateModified": "2026-06-11",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "publisher": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#webpage"
+      },
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://drdivyaplasticsurgeon.com/blog#blog",
+        "name": "Dr. Divya Sai Narsingam – Plastic Surgery Blog",
+        "url": "https://drdivyaplasticsurgeon.com/blog"
+      },
+      "inLanguage": "en-IN",
+      "wordCount": 436,
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Breast augmentation"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://drdivyaplasticsurgeon.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How Much Does Breast Augmentation Cost in Hyderabad? (2026 Complete Price Guide)",
+          "item": "https://drdivyaplasticsurgeon.com/blog/how-much-does-breast-augmentation-cost-in-hyderabad"
+        }
+      ]
+    }
+  ]
+}

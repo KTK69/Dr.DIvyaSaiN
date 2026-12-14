@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills",
+      "name": "Plastic Surgeon in Banjara Hills, Hyderabad | AIG Hospitals",
+      "description": "Consult Dr. Divya Sai Narsingam, MCh Plastic Surgeon, at Care Hospitals, Gachibowli, Hyderabad or AIG Hospitals, Banjara Hills, Hyderabad. Expert care for rhinoplasty, breast surgery, liposuction, reconstructive procedures, and more.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#location-aig"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/#location-aig"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills#breadcrumb"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the consultation fee for Dr. Divya Sai Narsingam at AIG Hospitals, Banjara Hills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consultation fees may vary. Please call +91 99001 35489 or contact AIG Hospitals, Banjara Hills directly to confirm the current consultation charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the recovery time after plastic surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recovery depends on the procedure. Non-surgical treatments usually involve minimal downtime, smaller procedures may take a few days, and major surgeries such as tummy tuck, breast reconstruction, or microvascular surgery may take several weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Dr. Divya Sai Narsingam perform both cosmetic and reconstructive surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Care spans cosmetic procedures such as rhinoplasty, liposuction, breast surgery, and body contouring, along with reconstructive care including onco reconstruction, trauma reconstruction, hand surgery, microvascular surgery, and burn reconstruction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book an appointment with the plastic surgeon at AIG Hospitals, Banjara Hills?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Appointments can be requested by calling +91 99001 35489, emailing drdivyaplasticsurgeon@gmail.com, or using the online appointment form. Consultation hours are Monday to Saturday, 4:00 PM to 5:00 PM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is plastic surgery covered by health insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reconstructive procedures such as trauma repair, burn reconstruction, hand surgery, and cancer reconstruction are often more likely to qualify for coverage than purely cosmetic procedures. Final eligibility depends on your insurance policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I choose a non-surgical aesthetic treatment instead of surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Botox and dermal fillers may be suitable for selected concerns involving fine lines, volume loss, and facial contour refinement without surgery."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plastic Surgeon in Banjara Hills",
+          "item": "https://drdivyaplasticsurgeon.com/plastic-surgeon-banjarahills"
+        }
+      ]
+    }
+  ]
+}

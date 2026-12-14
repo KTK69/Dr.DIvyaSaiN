@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty",
+      "name": "Rhinoplasty in Hyderabad | Dr. Divya Sai Narsingam",
+      "description": "Refining nasal shape and proportion while preserving breathing function. Specialist cosmetic surgery by Dr. Divya Sai Narsingam at CARE Hospitals, Gachibowli, Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://drdivyaplasticsurgeon.com/uploads/53ca1bfd407c2386d492.jpg"
+      },
+      "about": [
+        {
+          "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#procedure"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Nasal deformity"
+        },
+        {
+          "@type": "MedicalCondition",
+          "name": "Deviated nasal septum"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#procedure"
+      },
+      "specialty": "https://schema.org/PlasticSurgery",
+      "medicalAudience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Patient"
+      },
+      "reviewedBy": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "lastReviewed": "2026-12-10",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#breadcrumb"
+      }
+    },
+    {
+      "@type": "MedicalProcedure",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#procedure",
+      "name": "Rhinoplasty",
+      "alternateName": [
+        "Nose Job",
+        "Nose Reshaping Surgery"
+      ],
+      "url": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty",
+      "description": "Rhinoplasty balances nasal shape with facial proportions while maintaining or improving nasal airflow. Surgical planning considers the bridge, tip, and nostrils, with techniques chosen to deliver natural-looking results.",
+      "procedureType": "https://schema.org/SurgicalProcedure",
+      "bodyLocation": "Nose",
+      "howPerformed": "Shape refinement for bridge, tip, and nostrils; Functional assessment of the nasal airway; Open or closed technique based on anatomy; Natural, balanced facial proportions.",
+      "relevantSpecialty": "https://schema.org/PlasticSurgery",
+      "image": "https://drdivyaplasticsurgeon.com/uploads/53ca1bfd407c2386d492.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What can rhinoplasty correct?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rhinoplasty can reduce a hump, refine a wide or drooping tip, straighten a crooked nose, narrow the nostrils and, combined with septoplasty, improve breathing through a blocked nose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between open and closed rhinoplasty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open rhinoplasty uses a small incision across the skin between the nostrils for direct access and precision. Closed rhinoplasty keeps all incisions inside the nose. The choice depends on your anatomy and goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to recover from rhinoplasty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Splints are usually removed after about a week and most bruising settles in 2 weeks. The final refined shape, especially of the tip, can take 6 to 12 months to appear."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the right age for rhinoplasty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cosmetic rhinoplasty is generally done once nasal growth is complete, around 16 to 18 years of age. Functional or post-traumatic surgery may be considered earlier when needed."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://drdivyaplasticsurgeon.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rhinoplasty",
+          "item": "https://drdivyaplasticsurgeon.com/services/cosmetic/rhinoplasty"
+        }
+      ]
+    }
+  ]
+}

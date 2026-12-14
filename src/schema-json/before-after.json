@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://drdivyaplasticsurgeon.com/before-after#webpage",
+      "url": "https://drdivyaplasticsurgeon.com/before-after",
+      "name": "Before & After Gallery | Dr. Divya Sai Narsingam",
+      "description": "View before and after results for plastic and reconstructive surgery procedures by Dr. Divya Sai Narsingam in Hyderabad.",
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/#website"
+      },
+      "inLanguage": "en-IN",
+      "about": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "breadcrumb": {
+        "@id": "https://drdivyaplasticsurgeon.com/before-after#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://drdivyaplasticsurgeon.com/before-after#gallery"
+      }
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://drdivyaplasticsurgeon.com/before-after#gallery",
+      "name": "Before & After Gallery – Plastic Surgery Results by Dr. Divya Sai Narsingam",
+      "url": "https://drdivyaplasticsurgeon.com/before-after",
+      "author": {
+        "@id": "https://drdivyaplasticsurgeon.com/#physician"
+      },
+      "isPartOf": {
+        "@id": "https://drdivyaplasticsurgeon.com/before-after#webpage"
+      },
+      "about": [
+        {
+          "@type": "MedicalProcedure",
+          "name": "Breast reduction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Thighplasty"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Abdominoplasty"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Hand reconstruction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Syndactyly release"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Nail bed repair"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Lower limb microvascular reconstruction"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Gynecomastia surgery"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Breast augmentation"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Mastopexy"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Mole removal"
+        },
+        {
+          "@type": "MedicalProcedure",
+          "name": "Limb surgery"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://drdivyaplasticsurgeon.com/before-after#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://drdivyaplasticsurgeon.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Before & After",
+          "item": "https://drdivyaplasticsurgeon.com/before-after"
+        }
+      ]
+    }
+  ]
+}
