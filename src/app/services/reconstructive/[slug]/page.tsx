@@ -5,7 +5,7 @@ import PageWrapper from "@/components/ui/PageWrapper";
 import JsonLd from "@/components/JsonLd";
 import ServiceDetailClient from "@/components/services/ServiceDetailClient";
 import { fetchServices } from "@/lib/api";
-import { loadSchemaForPath } from "@/lib/schema-map";
+import { loadServiceSchema } from "@/lib/schema-map";
 import { buildUnifiedServiceMetadata } from "@/lib/seo";
 
 interface Props {
@@ -32,7 +32,7 @@ export default async function ReconstructiveServicePage({ params }: Props) {
   const service = services.find((entry) => entry.slug === slug && entry.category === "reconstructive");
   if (!service) notFound();
 
-  const schema = await loadSchemaForPath(`/services/reconstructive/${slug}`);
+  const schema = await loadServiceSchema(service);
 
   return (
     <PageWrapper>

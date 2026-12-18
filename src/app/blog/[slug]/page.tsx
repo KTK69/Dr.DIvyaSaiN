@@ -5,7 +5,7 @@ import JsonLd from "@/components/JsonLd";
 import BlogDetailClient from "@/components/blog/BlogDetailClient";
 import { fetchBlogBySlug, fetchBlogs } from "@/lib/api";
 import { getBlogRouteSlug, normalizeBlogSlug } from "@/lib/blog-links";
-import { loadSchemaForPath } from "@/lib/schema-map";
+import { loadBlogSchema } from "@/lib/schema-map";
 import { buildBlogMetadata } from "@/lib/seo";
 
 interface Props {
@@ -62,7 +62,7 @@ export default async function BlogDetailsPage({ params }: Props) {
     permanentRedirect(`/blog/${canonicalSlug}`);
   }
 
-  const schema = await loadSchemaForPath(`/blog/${canonicalSlug}`);
+  const schema = await loadBlogSchema(blog);
 
   return (
     <PageWrapper>

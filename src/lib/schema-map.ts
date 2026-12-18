@@ -1,5 +1,15 @@
+import { getBlogRouteSlug } from "@/lib/blog-links";
+import {
+  buildBlogJsonLd,
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  SITE_URL,
+  buildUnifiedServiceJsonLd,
+} from "@/lib/seo";
+import type { Blog, Service } from "@/types/content";
+
 // Maps each route to its JSON-LD file in /schema-json (copy that folder into your project, e.g. /src/schema-json)
-export const SCHEMA_FILES: Record<string, string> = {
+const SCHEMA_FILES: Record<string, string> = {
   '/': 'home',
   '/aboutus': 'about',
   '/contactus': 'contactus',
@@ -68,13 +78,194 @@ export const SCHEMA_FILES: Record<string, string> = {
   '/privacy-policy': 'privacy-policy',
 };
 
-export async function loadSchemaForPath(path: string): Promise<object> {
-  const schemaFile = SCHEMA_FILES[path];
+type JsonLdObject = Record<string, unknown>;
+
+function isJsonLdObject(value: unknown): value is JsonLdObject {
+  return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+
+function absoluteImageUrl(image: string): string | undefined {
+  if (!image.trim()) {
+    return undefined;
+  }
+
+  const url = new URL(image, SITE_URL);
+  return url.protocol === "http:" || url.protocol === "https:"
+    ? url.href
+    : undefined;
+}
+
+function withoutContext(value: JsonLdObject): JsonLdObject {
+  const result = { ...value };
+  delete result["@context"];
+  return result;
+}
+
+function mapSchemaGraph(
+  schema: object,
+  updateNode: (node: JsonLdObject) => JsonLdObject,
+): object {
+  if (!isJsonLdObject(schema) || !Array.isArray(schema["@graph"])) {
+    throw new Error("Expected a JSON-LD schema with an @graph array.");
+  }
+
+  return {
+    ...schema,
+    "@graph": schema["@graph"].map((node) =>
+      isJsonLdObject(node) ? updateNode(node) : node,
+    ),
+  };
+}
+
+function withImageUrl(
+  image: unknown,
+  url: string | undefined,
+): JsonLdObject | undefined {
+  if (!url) {
+    return undefined;
+  }
+
+  return {
+    ...(isJsonLdObject(image) ? image : { "@type": "ImageObject" }),
+    url,
+  };
+}
+
+function updateLastBreadcrumb(
+  node: JsonLdObject,
+  name: string,
+  url: string,
+): JsonLdObject {
+  const items = node.itemListElement;
+  if (!Array.isArray(items) || items.length === 0) {
+    return node;
+  }
+
+  const lastIndex = items.length - 1;
+  return {
+    ...node,
+    itemListElement: items.map((item, index) =>
+      index === lastIndex && isJsonLdObject(item)
+        ? { ...item, name, item: url }
+        : item,
+    ),
+  };
+}
+
+export async function loadBlogSchema(blog: Blog): Promise<object> {
+  const routeSlug = getBlogRouteSlug(blog);
+  const schemaFile = SCHEMA_FILES[`/blog/${routeSlug}`];
+  const dynamicArticle = buildBlogJsonLd(blog);
+  const imageUrl = absoluteImageUrl(blog.image);
 
   if (!schemaFile) {
-    throw new Error(`No JSON-LD schema is mapped for route "${path}".`);
+    return {
+      ...dynamicArticle,
+      image: imageUrl ? [imageUrl] : undefined,
+    };
   }
 
   const schemaModule = await import(`@/schema-json/${schemaFile}.json`);
-  return schemaModule.default;
+  const schema = schemaModule.default;
+  const articleUrl = dynamicArticle.mainEntityOfPage;
+
+  return mapSchemaGraph(schema, (node) => {
+    if (node["@type"] === "BlogPosting") {
+      return {
+        ...node,
+        headline: dynamicArticle.headline,
+        description: dynamicArticle.description,
+        image: imageUrl ? [imageUrl] : undefined,
+        datePublished: dynamicArticle.datePublished,
+        dateModified: dynamicArticle.dateModified,
+        wordCount: dynamicArticle.wordCount,
+        mainEntityOfPage: articleUrl,
+        author: dynamicArticle.author,
+        publisher: dynamicArticle.publisher,
+      };
+    }
+
+    if (node["@type"] === "MedicalWebPage") {
+      return {
+        ...node,
+        name: blog.meta_title?.trim() || blog.title,
+        description:
+          blog.meta_description?.trim() || dynamicArticle.description,
+        primaryImageOfPage: withImageUrl(node.primaryImageOfPage, imageUrl),
+      };
+    }
+
+    if (node["@type"] === "BreadcrumbList") {
+      return updateLastBreadcrumb(node, blog.title, String(articleUrl));
+    }
+
+    return node;
+  });
+}
+
+export async function loadServiceSchema(service: Service): Promise<object> {
+  const route = `/services/${service.category}/${service.slug}`;
+  const schemaFile = SCHEMA_FILES[route];
+  const serviceData = buildUnifiedServiceJsonLd(service);
+  const serviceUrl = serviceData.url;
+  const origin = new URL(serviceUrl).origin;
+  const serviceEntity = withoutContext(serviceData);
+  const imageUrl = absoluteImageUrl(service.image);
+  const faqSchema = buildFaqJsonLd(
+    (service.faq ?? []).map(({ question, answer }) => ({ question, answer })),
+  );
+  const breadcrumbSchema = buildBreadcrumbJsonLd([
+    { name: "Home", url: origin },
+    { name: "Services", url: `${origin}/services` },
+    { name: service.name, url: serviceUrl },
+  ]);
+  const faqEntity = withoutContext(faqSchema);
+  const breadcrumbEntity = withoutContext(breadcrumbSchema);
+  const dynamicGraph: JsonLdObject = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { ...serviceEntity, description: service.summary, image: imageUrl },
+      ...(service.faq?.length ? [faqEntity] : []),
+      breadcrumbEntity,
+    ],
+  };
+
+  if (!schemaFile) {
+    return dynamicGraph;
+  }
+
+  const schemaModule = await import(`@/schema-json/${schemaFile}.json`);
+  return mapSchemaGraph(schemaModule.default, (node) => {
+    if (node["@type"] === "MedicalWebPage") {
+      return {
+        ...node,
+        name: service.meta_title?.trim() || service.name,
+        description: service.meta_description?.trim() || service.summary,
+        primaryImageOfPage: withImageUrl(node.primaryImageOfPage, imageUrl),
+      };
+    }
+
+    if (node["@type"] === "MedicalProcedure") {
+      return {
+        ...node,
+        ...serviceEntity,
+        "@type": node["@type"],
+        description: service.summary,
+        image: imageUrl,
+      };
+    }
+
+    if (node["@type"] === "FAQPage") {
+      return {
+        ...node,
+        mainEntity: service.faq?.length ? faqEntity.mainEntity : undefined,
+      };
+    }
+
+    if (node["@type"] === "BreadcrumbList") {
+      return updateLastBreadcrumb(node, service.name, serviceUrl);
+    }
+
+    return node;
+  });
 }
