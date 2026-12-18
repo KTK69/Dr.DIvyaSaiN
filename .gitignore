@@ -35,6 +35,11 @@ yarn-error.log*
 
 # CMS content — lives on the server only; never commit or push
 data/site-content.runtime.json
+/server-site-content.runtime.json
+
+# Local exported schema bundle; the app source of truth is src/schema-json
+/Schema/
+/drdivya-schema-package.zip
 
 # Uploaded images — live on the server only; keep directory, not contents
 /public/uploads/*
